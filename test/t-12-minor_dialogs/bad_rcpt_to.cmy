@@ -4,7 +4,7 @@ c tcp_connect localhost:1025
 c <~ 220
 c -> HELO localhost
 c <~ 250
-c -> MAIL FROM:<test@testy.com>
+c -> MAIL FROM:<test@testy.invalid>
 c <~ 250
 
 c -> RCPT LALA: <>
@@ -19,7 +19,7 @@ c tcp_connect localhost:1025
 c <~ 220
 c -> HELO localhost
 c <~ 250
-c -> MAIL FROM:<test@testy.com>
+c -> MAIL FROM:<test@testy.invalid>
 c <~ 250
 
 c -> RCPT TO:<pepe>
@@ -34,7 +34,7 @@ c tcp_connect localhost:1025
 c <~ 220
 c -> HELO localhost
 c <~ 250
-c -> MAIL FROM:<test@testy.com>
+c -> MAIL FROM:<test@testy.invalid>
 c <~ 250
 
 c -> RCPT TO:<a@b/c>
@@ -49,7 +49,7 @@ c tcp_connect localhost:1025
 c <~ 220
 c -> HELO localhost
 c <~ 250
-c -> MAIL FROM:<test@testy.com>
+c -> MAIL FROM:<test@testy.invalid>
 c <~ 250
 
 c -> RCPT TO:<henryⅣ@testserver>
